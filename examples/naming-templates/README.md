@@ -70,6 +70,14 @@ Example:
 2026-08-24-renamerx-template-editor-shanghai.png
 ```
 
+## Rename a video and keep its audio and subtitles together
+
+A clip called `DJI_0042.MP4` can share its name with a separate recording and captions. Try a `{title}` template on copies before importing footage into your editor.
+
+[Try the four-file example and check your result](https://renamerx.com/docs/customization/templates?utm_source=github&utm_medium=referral&utm_campaign=clip_practice&utm_content=sidecar_guide#rename-a-video-and-its-sidecar-files). The 13 KB practice ZIP includes a three-second test clip, a WAV and two subtitle files.
+
+In RenamerX 1.6.1, turn on **Rename related files** in the template, then add only the MP4 to Batch Rename. If you use `Color-Bars` as the title, the matching WAV and SRT follow it. `DJI_0042.en.srt` keeps its name because of the extra `.en`. Keep the applied record so you can try **Undo**.
+
 ## Safer template design
 
 - Start with two or three fields and add more only when they improve search or sorting.
