@@ -26,6 +26,8 @@
 
 RenamerX reads supported documents, images, and videos and turns names such as `scan001.pdf`, `IMG_4821.jpg`, or `final_v3.mov` into clear, searchable filenames that follow your naming convention. AI extracts structured fields; reusable templates determine the final format; you review the proposed changes before applying them and can undo supported operations afterward.
 
+**Want to try it without using private documents?** [Download three fictional invoices and check the example filenames](https://renamerx.com/blog/rename-invoice-files?utm_source=github&utm_medium=referral&utm_campaign=invoice_practice&utm_content=readme#practice-invoices). See if you can spot the issue date, tell an invoice number from a purchase order number, and keep the leading zero in a scan.
+
 ![RenamerX showing imported files ready for content-based renaming](assets/screenshots/batch-rename-import.png)
 
 ## Why RenamerX

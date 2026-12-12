@@ -30,6 +30,18 @@ Example:
 2026-08-24-acme-invoice-inv-1042.pdf
 ```
 
+### Try a small batch
+
+[Get three fictional invoices and example filenames](https://renamerx.com/blog/rename-invoice-files?utm_source=github&utm_medium=referral&utm_campaign=invoice_practice&utm_content=template_guide#practice-invoices). For this exercise, choose the issue date, supplier and invoice number as your three fields. Use underscores between fields and keep the hyphen inside each invoice number.
+
+| File | What to check before applying the rename |
+| --- | --- |
+| `invoice.pdf` | Compare the issue date with the payment deadline. Which one would you sort by? |
+| `export.pdf` | Keep the invoice number, even when a purchase order number appears next to it. |
+| `scan_003.pdf` | Zoom in on the scan and check the leading zero in the number. |
+
+Expand **Check name** on the sample page to compare your preview with the reference names. AI suggestions can vary. Correct any differences before applying changes.
+
 ## Client deliverables
 
 ```text
