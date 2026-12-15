@@ -4,17 +4,25 @@ These examples are starting points to recreate in the RenamerX template editor. 
 
 ## Research documents
 
-```text
-{date}-{title}-{source}
-```
+### Keep papers with the same title and date distinct
 
-Useful for papers, reports, course materials, and reference documents. Prefer an ISO-style date and keep the title concise enough to remain readable in Finder and File Explorer.
+Our two sample papers share the title *Harbor Maps*, a publication date of April 8 and a download date of June 11. With just **Date** and **Title**, our test produced the same suggestion for both files, `2026-04-08_Harbor-Maps-Comparison.pdf`. Adding **Creator** gave each paper a distinct name that included the author's full name.
 
-Example:
+1. Make copies of a few PDFs, including one without a byline.
+2. In **Templates**, set **Filename format** to **Date**, **Creator**, **Title**, in that order. Choose English, `YYYY-MM-DD`, an underscore between fields and **Rename only**. [See the available template fields](https://renamerx.com/docs/customization/templates?utm_source=github&utm_medium=docs&utm_campaign=paper_check&utm_content=creator_field).
+3. Paste this into **Custom AI prompt** for documents with a labeled byline.
 
-```text
-2026-08-24-local-first-software-ink-and-switch.pdf
-```
+> Use the Published date, the full name on the Author line, and the exact title on the first line. Ignore Downloaded and References. Leave Creator empty if there is no Author line.
+
+We tested three fictional, text-based PDFs with the RenamerX 1.6.1 extraction and naming code and a local Qwen3.5-4B model. The suggestions below came from the model and filename formatter before any files were renamed.
+
+| Byline in the PDF | Suggested filename |
+| --- | --- |
+| Author: Mira Vale | `2026-04-08_Mira-Vale_Harbor-Maps.pdf` |
+| Author: Ellis Reed | `2026-04-08_Ellis-Reed_Harbor-Maps.pdf` |
+| No byline | `2026-04-08_Harbor-Maps.pdf` |
+
+**Review unsigned papers separately.** In an earlier run, we asked for a surname or `CHECK` when the author was missing. The model put `Harbor-Maps` in the creator field for the unsigned paper. Check the byline, publication date and duplicate suggestions against the PDFs before applying a batch. Scans and papers with multiple authors were outside this test.
 
 ## Invoices and receipts
 
