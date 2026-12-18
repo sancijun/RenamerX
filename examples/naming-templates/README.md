@@ -94,3 +94,15 @@ In RenamerX 1.6.1, turn on **Rename related files** in the template, then add on
 - Use controlled terms for fields with a limited vocabulary.
 - Review collision handling and filename length on a small batch.
 - Keep Review First enabled until the template produces predictable results.
+
+### Check the whole name before sharing a folder with Windows users
+
+Suppose you have a photo of an audio mixer's AUX panel. Removing the question mark from `AUX?.png` leaves `AUX.png`. Windows [reserves the name AUX even with an extension](https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file). A more descriptive name like `AUX-Panel.png` avoids that conflict.
+
+Try this with one PNG in our [browser photo renamer](https://renamerx.com/tools/photo-renamer?utm_source=github&utm_medium=docs&utm_campaign=reserved_name&utm_content=aux_png).
+
+1. Choose one photo. In **New name**, enter `AUX?` without the extension. The tool flags the question mark.
+2. Remove the question mark. The warning changes because `AUX` is reserved.
+3. Enter `AUX-Panel`. Check the preview for `AUX-Panel.png`, then select **Save renamed copy**.
+
+This exercise checks a name you type in the browser. When using a desktop template, review the complete suggestions before applying them, especially when a missing field leaves just a short code.
