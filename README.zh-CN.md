@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://renamerx.com/zh/">
+  <a href="https://renamerx.com/zh">
     <img src="assets/renamerx-wordmark.png" alt="RenamerX" width="520">
   </a>
 </p>
@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="README.md">English</a> ·
-  <a href="https://renamerx.com/zh/docs">使用文档</a> ·
-  <a href="https://renamerx.com/zh/privacy">隐私政策</a> ·
+  <a href="https://renamerx.com/docs">使用文档（英文）</a> ·
+  <a href="https://renamerx.com/privacy">隐私政策（英文）</a> ·
   <a href="SUPPORT.md">支持</a>
 </p>
 
@@ -40,13 +40,15 @@ RenamerX 读取支持的文档、图片和视频，将 `scan001.pdf`、`IMG_4821
 
 ### macOS
 
-从 [RenamerX 官网](https://renamerx.com/zh/)下载当前 macOS 版本。
+需要 macOS 13.3 或更高版本。使用 Apple 芯片的 Mac 可选择内置本地 AI。使用 Intel Mac 时，可在设置中选择云端 AI 服务。
+
+从 [RenamerX 官网](https://renamerx.com/zh)下载当前 macOS 版本。
 
 ### Windows
 
-通过 [Microsoft Store](https://apps.microsoft.com/detail/9N03KWP1XM0D) 安装和更新 RenamerX。
+通过 [Microsoft Store](https://apps.microsoft.com/detail/9n03kwp1xm0d) 安装和更新 RenamerX。
 
-当前系统要求、首次启动资源下载和 AI 服务选择请查看[安装指南](https://renamerx.com/zh/docs/getting-started/installation)。
+当前系统要求、首次启动资源下载和 AI 服务选择请查看[安装指南（英文）](https://renamerx.com/docs/getting-started/installation)。
 
 ## 工作流程
 
@@ -66,7 +68,7 @@ RenamerX 读取支持的文档、图片和视频，将 `scan001.pdf`、`IMG_4821
 - **OpenAI 和 Google Gemini：**分析所需的内容、预览、元数据和命名设置会发送给所选云服务，并适用该服务的条款。
 - **运营服务：**下载、更新、许可证、购买、网站分析和诊断可能使用网络服务，具体以当前政策为准。
 
-处理敏感材料前，请阅读[隐私边界说明](docs/privacy-boundaries.md)、[安全与隐私文档](https://renamerx.com/zh/docs/help-support/security-and-privacy)和[隐私政策](https://renamerx.com/zh/privacy)。
+处理敏感材料前，请阅读[隐私边界说明](docs/privacy-boundaries.md)、[安全与隐私文档（英文）](https://renamerx.com/docs/help-support/security-and-privacy)和[隐私政策（英文）](https://renamerx.com/privacy)。
 
 ## 问题反馈
 

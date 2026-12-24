@@ -4,11 +4,13 @@ RenamerX officially supports macOS and Windows.
 
 ## macOS
 
+RenamerX runs on Apple silicon and Intel Macs with macOS 13.3 or later. On Apple silicon, you can use built-in local AI. On an Intel Mac, you can choose a cloud AI provider during setup.
+
 Download the current macOS installer from [renamerx.com](https://renamerx.com/). RenamerX checks for signed macOS updates inside the application.
 
 ## Windows
 
-Install RenamerX from [Microsoft Store](https://apps.microsoft.com/detail/9N03KWP1XM0D). Microsoft Store delivers future Windows updates.
+Install RenamerX from [Microsoft Store](https://apps.microsoft.com/detail/9n03kwp1xm0d). Microsoft Store delivers future Windows updates.
 
 ## First launch
 

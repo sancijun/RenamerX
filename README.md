@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://renamerx.com/"><img alt="Website" src="https://img.shields.io/badge/Website-renamerx.com-111111"></a>
-  <a href="https://apps.microsoft.com/detail/9N03KWP1XM0D"><img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft-Store-0078D4?logo=microsoft"></a>
+  <a href="https://apps.microsoft.com/detail/9n03kwp1xm0d"><img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft-Store-0078D4?logo=microsoft"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows-555555">
 </p>
 
@@ -52,11 +52,13 @@ RenamerX reads supported documents, images, and videos and turns names such as `
 
 ### macOS
 
+RenamerX runs on Apple silicon and Intel Macs with macOS 13.3 or later. On Apple silicon, you can use built-in local AI. On an Intel Mac, you can choose a cloud AI provider during setup.
+
 Download the current macOS release from the [official website](https://renamerx.com/).
 
 ### Windows
 
-Install and update RenamerX through the [Microsoft Store](https://apps.microsoft.com/detail/9N03KWP1XM0D).
+Install and update RenamerX through the [Microsoft Store](https://apps.microsoft.com/detail/9n03kwp1xm0d).
 
 See the [installation guide](https://renamerx.com/docs/getting-started/installation) for current system requirements, first-launch resource setup, and AI-provider options.
 
